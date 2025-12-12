@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CDCR Insitutions Map</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="interface">
+      <!-- table -->
+      <div class="first-row">
+        <div class="table-area">
+          <div class="table-title">
+            <h2>Institutions</h2>
+          </div>
+          <div class="table">
+            <!-- storm -->
+            <div
+              class="institution light-green institution-trigger"
+              data-institution="ASP"
+              id="asp-cell"
+            >
+              ASP
+            </div>
+            <div
+              class="institution light-green institution-trigger"
+              data-institution="CAL"
+              id="cal-cell"
+            >
+              CAL
+            </div>
+            <div
+              class="institution light-green institution-trigger"
+              data-institution="CCI"
+              id="cci-cell"
+            >
+              CCI
+            </div>
+            <div
+              class="institution light-green institution-trigger"
+              data-institution="CCW"
+              id="ccw-cell"
+            >
+              CCW
+            </div>
+            <div
+              class="institution light-green institution-trigger"
+              data-institution="CEN"
+              id="cen-cell"
+            >
+              CEN
+            </div>
+            <div
+              class="institution light-green institution-trigger"
+              data-institution="CHC"
+              id="chc-cell"
+            >
+              CHC
+            </div>
+            <div
+              class="institution light-green institution-trigger"
+              data-institution="CIM"
+              id="cim-cell"
+            >
+              CIM
+            </div>
+            <div
+              class="institution light-green institution-trigger"
+              data-institution="CIW"
+              id="ciw-cell"
+            >
+              CIW
+            </div>
+            <!-- ethan -->
+            <div
+              class="institution goldenrod institution-trigger"
+              data-institution="CMC"
+              id="cmc-cell"
+            >
+              CMC
+            </div>
+            <div
+              class="institution goldenrod institution-trigger"
+              data-institution="CMF"
+              id="cmf-cell"
+            >
+              CMF
+            </div>
+            <div
+              class="institution goldenrod institution-trigger"
+              data-institution="COR"
+              id="cor-cell"
+            >
+              COR
+            </div>
+            <div
+              class="institution goldenrod institution-trigger"
+              data-institution="CRC"
+              id="crc-cell"
+            >
+              CRC
+            </div>
+            <div
+              class="institution goldenrod institution-trigger"
+              data-institution="CTF"
+              id="ctf-cell"
+            >
+              CTF
+            </div>
+            <div
+              class="institution goldenrod institution-trigger"
+              data-institution="FSP"
+              id="fsp-cell"
+            >
+              FSP
+            </div>
+            <div
+              class="institution goldenrod institution-trigger"
+              data-institution="HDP"
+              id="hdp-cell"
+            >
+              HDP
+            </div>
+            <!-- hilton -->
+            <div
+              class="institution light-purple institution-trigger"
+              data-institution="ISP"
+              id="isp-cell"
+            >
+              ISP
+            </div>
+            <div
+              class="institution light-purple institution-trigger"
+              data-institution="KVP"
+              id="kvp-cell"
+            >
+              KVP
+            </div>
+            <div
+              class="institution light-purple institution-trigger"
+              data-institution="LAC"
+              id="lac-cell"
+            >
+              LAC
+            </div>
+            <div
+              class="institution light-purple institution-trigger"
+              data-institution="MCP"
+              id="mcp-cell"
+            >
+              MCP
+            </div>
+            <div
+              class="institution light-purple institution-trigger"
+              data-institution="NKP"
+              id="nkp-cell"
+            >
+              NKP
+            </div>
+            <div
+              class="institution light-purple institution-trigger"
+              data-institution="PBP"
+              id="pbp-cell"
+            >
+              PBP
+            </div>
+            <div
+              class="institution light-purple institution-trigger"
+              data-institution="PVP"
+              id="pvp-cell"
+            >
+              PVP
+            </div>
+            <div
+              class="institution light-purple institution-trigger"
+              data-institution="RJD"
+              id="rjd-cell"
+            >
+              RJD
+            </div>
+            <!-- angela -->
+            <div
+              class="institution light-blue institution-trigger"
+              data-institution="SAC"
+              id="sac-cell"
+            >
+              SAC
+            </div>
+            <div
+              class="institution light-blue institution-trigger"
+              data-institution="SAT"
+              id="sat-cell"
+            >
+              SAT
+            </div>
+            <div
+              class="institution light-blue institution-trigger"
+              data-institution="SCC"
+              id="scc-cell"
+            >
+              SCC
+            </div>
+            <div
+              class="institution light-blue institution-trigger"
+              data-institution="SOL"
+              id="sol-cell"
+            >
+              SOL
+            </div>
+            <div
+              class="institution light-blue institution-trigger"
+              data-institution="SQP"
+              id="sqp-cell"
+            >
+              SQP
+            </div>
+            <div
+              class="institution light-blue institution-trigger"
+              data-institution="SVP"
+              id="svp-cell"
+            >
+              SVP
+            </div>
+            <div
+              class="institution light-blue institution-trigger"
+              data-institution="VSP"
+              id="vsp-cell"
+            >
+              VSP
+            </div>
+            <div
+              class="institution light-blue institution-trigger"
+              data-institution="WSP"
+              id="wsp-cell"
+            >
+              WSP
+            </div>
+            <div class="institution white"></div>
+          </div>
+          <!-- <div class="analysts">
+          <div class="button-row">
+            <button>STORM</button>
+            <button>ETHAN</button>
+            <button>HILTON</button>
+            <button>ANGELA</button>
+          </div>
+          <div class="button-row"><button>RESET</button></div>
+          </div> -->
+          <!-- <div class="map-controls">
+            <button id="zoomOut">−</button>
+            <button id="zoomIn">+</button>
+            <div class="pan-controls">
+              <button data-pan="up">↑</button>
+              <button data-pan="down">↓</button>
+              <button data-pan="left">←</button>
+              <button data-pan="right">→</button>
+            </div>
+            <button id="reset-map">Reset Map</button>
+          </div> -->
+        </div>
+      </div>
+      <div class="second-row">
+        <!-- sidebar -->
+
+        <div class="sidebar" id="sidebar">
+          <h2 class="details">Institution Details</h2>
+          <div class="text-details">
+            <h3 class="institution-abbreviation"></h3>
+          </div>
+          <div class="text-details">
+            <p>Name:</p>
+            <p class="institution-name"></p>
+          </div>
+          <div class="text-details">
+            <p>Location:</p>
+            <p class="institution-location"></p>
+          </div>
+          <div class="text-details">
+            <p>Warden:</p>
+            <p class="institution-warden"></p>
+          </div>
+          <div class="text-details">
+            <p>TVS:</p>
+            <p class="institution-TVS"></p>
+          </div>
+          <div class="text-details">
+            <p>Analyst:</p>
+            <p class="institution-analyst"></p>
+          </div>
+          <div class="close-sidebar" id="close-sidebar">
+            <button>Close</button>
+          </div>
+        </div>
+
+        <!-- maps -->
+        <div class="map-viewport">
+          <div class="map-controls map-controls--overlay">
+            <button class="map-button" id="zoomOut">−</button>
+            <button class="map-button" id="zoomIn">+</button>
+            <div class="pan-controls">
+              <div class="arrow">
+                <button class="map-button" data-pan="up">↑</button>
+              </div>
+              <div class="left-right">
+              <button class="map-button" data-pan="left">←</button>
+              <button class="map-button" data-pan="right">→</button>
+              </div>
+              <div class="arrow">
+                <button class="map-button" data-pan="down">↓</button>
+              </div>
+            </div>
+            <button class="reset" id="reset-map">Reset Map</button>
+          </div>
+          <div class="wrapper" id="wrapper">
+            <img
+              src="images/cdcr_interactive_base_map.png"
+              class="base"
+              alt=""
+            />
+
+            <!-- hilton - purple -->
+
+            <img
+              src="images/hilton/cdcr_interactive_hilton_isp.png"
+              class="overlay"
+              id="overlay-isp"
+              alt=""
+            />
+
+            <img
+              src="images/hilton/cdcr_interactive_hilton_kvp.png"
+              class="overlay"
+              id="overlay-kvp"
+              alt=""
+            />
+
+            <img
+              src="images/hilton/cdcr_interactive_hilton_lac.png"
+              class="overlay"
+              id="overlay-lac"
+              alt=""
+            />
+
+            <img
+              src="images/hilton/cdcr_interactive_hilton_mcp.png"
+              class="overlay"
+              id="overlay-mcp"
+              alt=""
+            />
+
+            <img
+              src="images/hilton/cdcr_interactive_hilton_nkp.png"
+              class="overlay"
+              id="overlay-nkp"
+              alt=""
+            />
+
+            <img
+              src="images/hilton/cdcr_interactive_hilton_pbp.png"
+              class="overlay"
+              id="overlay-pbp"
+              alt=""
+            />
+
+            <img
+              src="images/hilton/cdcr_interactive_hilton_pvp.png"
+              class="overlay"
+              id="overlay-pvp"
+              alt=""
+            />
+
+            <img
+              src="images/hilton/cdcr_interactive_hilton_rjd.png"
+              class="overlay"
+              id="overlay-rjd"
+              alt=""
+            />
+
+            <!-- ethan - gold -->
+
+            <img
+              src="images/ethan/cdcr_interactive_ethan_cmc.png"
+              class="overlay"
+              id="overlay-cmc"
+              alt=""
+            />
+
+            <img
+              src="images/ethan/cdcr_interactive_ethan_cmf.png"
+              class="overlay"
+              id="overlay-cmf"
+              alt=""
+            />
+
+            <img
+              src="images/ethan/cdcr_interactive_ethan_cor.png"
+              class="overlay"
+              id="overlay-cor"
+              alt=""
+            />
+
+            <img
+              src="images/ethan/cdcr_interactive_ethan_crc.png"
+              class="overlay"
+              id="overlay-crc"
+              alt=""
+            />
+
+            <img
+              src="images/ethan/cdcr_interactive_ethan_ctf.png"
+              class="overlay"
+              id="overlay-ctf"
+              alt=""
+            />
+
+            <img
+              src="images/ethan/cdcr_interactive_ethan_fsp.png"
+              class="overlay"
+              id="overlay-fsp"
+              alt=""
+            />
+
+            <img
+              src="images/ethan/cdcr_interactive_ethan_hdp.png"
+              class="overlay"
+              id="overlay-hdp"
+              alt=""
+            />
+
+            <!-- angela - blue -->
+
+            <img
+              src="images/angela/cdcr_interactive_angela_sac.png"
+              class="overlay"
+              id="overlay-sac"
+              alt=""
+            />
+
+            <img
+              src="images/angela/cdcr_interactive_angela_sat.png"
+              class="overlay"
+              id="overlay-sat"
+              alt=""
+            />
+
+            <img
+              src="images/angela/cdcr_interactive_angela_scc.png"
+              class="overlay"
+              id="overlay-scc"
+              alt=""
+            />
+
+            <img
+              src="images/angela/cdcr_interactive_angela_sol.png"
+              class="overlay"
+              id="overlay-sol"
+              alt=""
+            />
+
+            <img
+              src="images/angela/cdcr_interactive_angela_sqp.png"
+              class="overlay"
+              id="overlay-sqp"
+              alt=""
+            />
+
+            <img
+              src="images/angela/cdcr_interactive_angela_svp.png"
+              class="overlay"
+              id="overlay-svp"
+              alt=""
+            />
+
+            <img
+              src="images/angela/cdcr_interactive_angela_vsp.png"
+              class="overlay"
+              id="overlay-vsp"
+              alt=""
+            />
+
+            <img
+              src="images/angela/cdcr_interactive_angela_wsp.png"
+              class="overlay"
+              id="overlay-wsp"
+              alt=""
+            />
+
+            <!-- storm - green -->
+
+            <img
+              src="images/storm/cdcr_interactive_storm_asp.png"
+              class="overlay"
+              id="overlay-asp"
+              alt=""
+            />
+
+            <img
+              src="images/storm/cdcr_interactive_storm_cal.png"
+              class="overlay"
+              id="overlay-cal"
+              alt=""
+            />
+
+            <img
+              src="images/storm/cdcr_interactive_storm_cci.png"
+              class="overlay"
+              id="overlay-cci"
+              alt=""
+            />
+
+            <img
+              src="images/storm/cdcr_interactive_storm_ccw.png"
+              class="overlay"
+              id="overlay-ccw"
+              alt=""
+            />
+
+            <img
+              src="images/storm/cdcr_interactive_storm_cen.png"
+              class="overlay"
+              id="overlay-cen"
+              alt=""
+            />
+
+            <img
+              src="images/storm/cdcr_interactive_storm_chc.png"
+              class="overlay"
+              id="overlay-chc"
+              alt=""
+            />
+
+            <img
+              src="images/storm/cdcr_interactive_storm_cim.png"
+              class="overlay"
+              id="overlay-cim"
+              alt=""
+            />
+
+            <img
+              src="images/storm/cdcr_interactive_storm_ciw.png"
+              class="overlay"
+              id="overlay-ciw"
+              alt=""
+            />
+
+            <!-- storm green areas  -->
+            <div
+              class="green-box-asp storm institution-trigger"
+              data-institution="ASP"
+              id="asp-hot-spot"
+            ></div>
+            <div
+              class="green-box-cal storm institution-trigger"
+              data-institution="CAL"
+              id="cal-hot-spot"
+            ></div>
+            <div
+              class="green-box-cci storm institution-trigger"
+              data-institution="CCI"
+              id="cci-hot-spot"
+            ></div>
+            <div
+              class="green-box-ccw storm institution-trigger"
+              data-institution="CCW"
+              id="ccw-hot-spot"
+            ></div>
+            <div
+              class="green-box-cen storm institution-trigger"
+              data-institution="CEN"
+              id="cen-hot-spot"
+            ></div>
+            <div
+              class="green-box-chc storm institution-trigger"
+              data-institution="CHC"
+              id="chc-hot-spot"
+            ></div>
+            <div
+              class="green-box-cim storm institution-trigger"
+              data-institution="CIM"
+              id="cim-hot-spot"
+            ></div>
+            <div
+              class="green-box-ciw storm institution-trigger"
+              data-institution="CIW"
+              id="ciw-hot-spot"
+            ></div>
+
+            <!-- ethan gold click areas  -->
+            <div
+              class="gold-box-cmc ethan institution-trigger"
+              data-institution="CMC"
+              id="cmc-hot-spot"
+            ></div>
+            <div
+              class="gold-box-cmf ethan institution-trigger"
+              data-institution="CMF"
+              id="cmf-hot-spot"
+            ></div>
+            <div
+              class="gold-box-cor ethan institution-trigger"
+              data-institution="COR"
+              id="cor-hot-spot"
+            ></div>
+            <div
+              class="gold-box-crc ethan institution-trigger"
+              data-institution="CRC"
+              id="crc-hot-spot"
+            ></div>
+            <div
+              class="gold-box-ctf ethan institution-trigger"
+              data-institution="CTF"
+              id="ctf-hot-spot"
+            ></div>
+            <div
+              class="gold-box-fsp ethan institution-trigger"
+              data-institution="FSP"
+              id="fsp-hot-spot"
+            ></div>
+            <div
+              class="gold-box-hdp ethan institution-trigger"
+              data-institution="HDP"
+              id="hdp-hot-spot"
+            ></div>
+
+            <!-- hilton purple click areas  -->
+            <div
+              class="purple-box-isp hilton institution-trigger"
+              data-institution="ISP"
+              id="isp-hot-spot"
+            ></div>
+            <div
+              class="purple-box-kvp hilton institution-trigger"
+              data-institution="KVP"
+              id="kvp-hot-spot"
+            ></div>
+            <div
+              class="purple-box-lac hilton institution-trigger"
+              data-institution="LAC"
+              id="lac-hot-spot"
+            ></div>
+            <div
+              class="purple-box-mcp hilton institution-trigger"
+              data-institution="MCP"
+              id="mcp-hot-spot"
+            ></div>
+            <div
+              class="purple-box-nkp hilton institution-trigger"
+              data-institution="NKP"
+              id="nkp-hot-spot"
+            ></div>
+            <div
+              class="purple-box-pbp hilton institution-trigger"
+              data-institution="PBP"
+              id="pbp-hot-spot"
+            ></div>
+            <div
+              class="purple-box-pvp hilton institution-trigger"
+              data-institution="PVP"
+              id="pvp-hot-spot"
+            ></div>
+            <div
+              class="purple-box-rjd hilton institution-trigger"
+              data-institution="RJD"
+              id="rjd-hot-spot"
+            ></div>
+
+            <!-- angela blue areas  -->
+            <div
+              class="blue-box-sac angela institution-trigger"
+              data-institution="SAC"
+              id="sac-hot-spot"
+            ></div>
+            <div
+              class="blue-box-sat angela institution-trigger"
+              data-institution="SAT"
+              id="sat-hot-spot"
+            ></div>
+            <div
+              class="blue-box-scc angela institution-trigger"
+              data-institution="SCC"
+              id="scc-hot-spot"
+            ></div>
+            <div
+              class="blue-box-sol angela institution-trigger"
+              data-institution="SOL"
+              id="sol-hot-spot"
+            ></div>
+            <div
+              class="blue-box-sqp angela institution-trigger"
+              data-institution="SQP"
+              id="sqp-hot-spot"
+            ></div>
+            <div
+              class="blue-box-svp angela institution-trigger"
+              data-institution="SVP"
+              id="svp-hot-spot"
+            ></div>
+            <div
+              class="blue-box-vsp angela institution-trigger"
+              data-institution="VSP"
+              id="vsp-hot-spot"
+            ></div>
+            <div
+              class="blue-box-wsp angela institution-trigger"
+              data-institution="WSP"
+              id="wsp-hot-spot"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

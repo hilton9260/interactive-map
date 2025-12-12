@@ -1,0 +1,629 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.interface {
+  display: flex;
+  flex-direction: column;
+}
+
+.first-row {
+  padding: 20px;
+  background-color: black;
+}
+
+.second-row {
+  display: flex;
+}
+
+/* table */
+
+.table-area {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+
+  color: white;
+}
+.table-title {
+  display: flex;
+  justify-content: center;
+  width: 488px;
+}
+
+.table {
+  display: grid;
+  grid-template-columns: repeat(8, 60px);
+  gap: 1px; /* creates the lines between cells */
+  background-color: black; /* makes the gap show as black */
+  padding: 1px;
+  margin-top: 12px;
+  margin-bottom: 10px;
+}
+
+/* map controls - pan and zoom */
+
+.map-controls {
+  display: flex;
+align-items: center;
+}
+
+.map-controls--overlay {
+  position: absolute;
+  right: 20px;
+  top: 20px; /* or top: 20px; */
+  z-index: 9999;
+  display: flex;
+  gap: 8px;
+}
+
+.arrow {
+  display: flex;
+  justify-content: center;
+}
+
+.reset {
+  padding: 7px;
+}
+
+.map-button {
+height: 34px;
+width: 34px;
+}
+
+.pan-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+
+
+/* sidebar */
+
+.sidebar {
+  background-color: black;
+  color: white;
+  width: 0%;
+  opacity: 0;
+  display: block;
+  overflow: hidden;
+  padding-left: 25px;
+  padding-right: 40px;
+  transition: 0.35s ease;
+}
+
+.sidebar.open {
+  width: 40%;
+  opacity: 1;
+}
+
+.close-sidebar {
+  margin-top: 25px;
+  display: flex;
+  justify-content: end;
+}
+
+.details {
+  margin-bottom: 10px;
+}
+
+.text-details {
+  display: flex;
+  padding: 10px;
+  gap: 10px;
+}
+
+/* maps */
+
+.wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  transform-origin: top left;
+}
+
+.map-viewport {
+  width: 100%;
+  /* height: 600px; */
+  overflow: hidden;
+  position: relative;
+}
+
+.base {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.test {
+  position: absolute;
+  top: 10%;
+  left: 3%;
+}
+
+/* storm green areas */
+.green-box-asp {
+  position: absolute;
+  top: 61.3%;
+  left: 41.3%;
+  height: 3.9%;
+  width: 2.3%;
+  /* background-color: green; */
+  /* opacity: 30%; */
+  clip-path: polygon(100% 99%, 0% 100%, 1% 38%, 58% 39%, 58% 68%, 100% 68%);
+}
+
+.green-box-cal {
+  position: absolute;
+  top: 91.8%;
+  left: 86.2%;
+  height: 1.5%;
+  width: 4.2%;
+  /* background-color: green;
+  opacity: 30%; */
+}
+
+.green-box-cci {
+  position: absolute;
+  top: 72.6%;
+  left: 55.8%;
+  height: 1.5%;
+  width: 4.2%;
+  /* background-color: green;
+  opacity: 30%; */
+}
+
+.green-box-ccw {
+  position: absolute;
+  top: 51.1%;
+  left: 41.4%;
+  height: 3%;
+  width: 3%;
+  /* background-color: green;
+  opacity: 30%; */
+  clip-path: polygon(
+    100% 99%,
+    1% 100%,
+    0% 60%,
+    30% 60%,
+    30% 23%,
+    72% 23%,
+    73% 60%,
+    99% 60%
+  );
+}
+
+.green-box-cen {
+  position: absolute;
+  top: 96.6%;
+  left: 82.8%;
+  height: 1.5%;
+  width: 4.2%;
+  /* background-color: green;
+  opacity: 30%; */
+}
+
+.green-box-chc {
+  position: absolute;
+  top: 41.5%;
+  left: 29.9%;
+  height: 3%;
+  width: 3%;
+  /* background-color: green;
+  opacity: 30%; */
+  clip-path: polygon(
+    100% 50%,
+    72% 51%,
+    72% 100%,
+    24% 100%,
+    24% 52%,
+    0% 52%,
+    0% 0%,
+    100% 1%
+  );
+}
+
+.green-box-cim {
+  position: absolute;
+  top: 80.8%;
+  left: 65.2%;
+  height: 3.7%;
+  width: 3.4%;
+  /* background-color: green;
+  opacity: 30%; */
+  clip-path: polygon(
+    100% 82%,
+    45% 82%,
+    45% 100%,
+    0 100%,
+    0 58%,
+    39% 58%,
+    39% 43%,
+    100% 43%
+  );
+}
+
+.green-box-ciw {
+  position: absolute;
+  top: 84%;
+  left: 62.9%;
+  height: 3.6%;
+  width: 2.6%;
+  /* background-color: green;
+  opacity: 30%; */
+  clip-path: polygon(
+    100% 100%,
+    0% 99%,
+    0 66%,
+    31% 66%,
+    26% 46%,
+    42% 32%,
+    80% 31%,
+    80% 65%,
+    100% 66%
+  );
+}
+
+/* ethan gold areas */
+.gold-box-cmc {
+  position: absolute;
+  top: 69.4%;
+  left: 36.7%;
+  height: 1.5%;
+  width: 4.2%;
+  /* background-color: goldenrod;
+  opacity: 30%; */
+}
+
+.gold-box-cmf {
+  position: absolute;
+  top: 36.4%;
+  left: 22.9%;
+  height: 2.8%;
+  width: 3.2%;
+  /* background-color: goldenrod;
+  opacity: 50%; */
+  clip-path: polygon(50% 100%, 1% 100%, 0 61%, 35% 13%, 100% 12%, 100% 52%);
+}
+
+.gold-box-cor {
+  position: absolute;
+  top: 61%;
+  left: 43.3%;
+  height: 1.5%;
+  width: 3.75%;
+  /* background-color: goldenrod;
+  opacity: 30%; */
+}
+
+.gold-box-crc {
+  position: absolute;
+  top: 85.1%;
+  left: 67%;
+  height: 1.5%;
+  width: 4.2%;
+  /* background-color: goldenrod;
+  opacity: 30%; */
+}
+
+.gold-box-ctf {
+  position: absolute;
+  top: 57.5%;
+  left: 26.6%;
+  height: 2.5%;
+  width: 3.75%;
+  /* background-color: goldenrod;
+  opacity: 50%; */
+  clip-path: polygon(100% 50%, 75% 65%, 37% 65%, 0 66%, 0 9%, 100% 13%);
+}
+
+.gold-box-fsp {
+  position: absolute;
+  top: 34.4%;
+  left: 28.1%;
+  height: 2.6%;
+  width: 3.2%;
+  /* background-color: goldenrod;
+  opacity: 50%; */
+  clip-path: polygon(100% 50%, 75% 65%, 28% 65%, 0 66%, 0 9%, 100% 13%);
+}
+
+.gold-box-hdp {
+  position: absolute;
+  top: 16.3%;
+  left: 36.8%;
+  height: 1.75%;
+  width: 3.75%;
+  /* background-color: goldenrod;
+  opacity: 50%; */
+}
+
+/* hilton purple areas */
+.purple-box-isp {
+  position: absolute;
+  top: 87.2%;
+  left: 90.7%;
+  height: 1.75%;
+  width: 3.77%;
+  /* background-color: purple;
+  opacity: 50%; */
+}
+
+.purple-box-kvp {
+  position: absolute;
+  top: 65.6%;
+  left: 48.1%;
+  height: 1.75%;
+  width: 3.77%;
+  /* background-color: purple;
+  opacity: 50%; */
+}
+
+.purple-box-lac {
+  position: absolute;
+  top: 75.8%;
+  left: 58.9%;
+  height: 1.75%;
+  width: 3.77%;
+  /* background-color: purple;
+  opacity: 50%; */
+}
+
+.purple-box-mcp {
+  position: absolute;
+  top: 37%;
+  left: 33.2%;
+  height: 2.6%;
+  width: 2.9%;
+  /* background-color: purple;
+  opacity: 50%; */
+  clip-path: polygon(100% 52%, 53% 52%, 53% 100%, 1% 100%, 1% 0%, 100% 0);
+}
+
+.purple-box-nkp {
+  position: absolute;
+  top: 65.7%;
+  left: 52%;
+  height: 1.75%;
+  width: 3.77%;
+  /* background-color: purple;
+  opacity: 50%; */
+}
+
+.purple-box-pbp {
+  position: absolute;
+  top: 0.3%;
+  left: 2.3%;
+  height: 1.75%;
+  width: 3.75%;
+  /* background-color: purple; */
+  /* opacity: 50%; */
+}
+
+.purple-box-pvp {
+  position: absolute;
+  top: 60.1%;
+  left: 38.8%;
+  height: 2.9%;
+  width: 2.9%;
+  /* background-color: purple;
+  opacity: 50%; */
+  clip-path: polygon(
+    100% 50%,
+    72% 51%,
+    72% 100%,
+    24% 100%,
+    24% 52%,
+    0% 52%,
+    0% 0%,
+    100% 1%
+  );
+}
+
+.purple-box-rjd {
+  position: absolute;
+  top: 97.8%;
+  left: 72.2%;
+  height: 1.5%;
+  width: 3.77%;
+  /* background-color: purple;
+  opacity: 50%; */
+}
+
+/* angela blue areas */
+.blue-box-sac {
+  position: absolute;
+  top: 34.8%;
+  left: 30.4%;
+  height: 4.1%;
+  width: 2.2%;
+  /* background-color: blue;
+  opacity: 30%; */
+  clip-path: polygon(100% 50%, 100% 73%, 0% 72%, 1% 40%, 58% 17%, 100% 18%);
+}
+
+.blue-box-sat {
+  position: absolute;
+  top: 62.6%;
+  left: 43.8%;
+  height: 1.2%;
+  width: 3.75%;
+  /* background-color: blue;
+  opacity: 30%; */
+}
+
+.blue-box-scc {
+  position: absolute;
+  top: 42.3%;
+  left: 37.7%;
+  height: 1.5%;
+  width: 3.75%;
+  /* background-color: blue;
+  opacity: 30%; */
+}
+
+.blue-box-sol {
+  position: absolute;
+  top: 37%;
+  left: 23.6%;
+  height: 3.5%;
+  width: 3.4%;
+  /* background-color: blue;
+  opacity: 30%; */
+  clip-path: polygon(99% 99%, 1% 100%, 1% 65%, 52% 62%, 100% 54%);
+}
+
+.blue-box-sqp {
+  position: absolute;
+  top: 39.2%;
+  left: 15.8%;
+  height: 4%;
+  width: 3%;
+  /* background-color: blue;
+  opacity: 30%; */
+  clip-path: polygon(99% 99%, 57% 100%, 1% 66%, 1% 36%, 80% 34%, 86% 64%);
+}
+
+.blue-box-svp {
+  position: absolute;
+  top: 57.8%;
+  left: 29%;
+  height: 3.6%;
+  width: 2.6%;
+  /* background-color: blue;
+  opacity: 30%; */
+  clip-path: polygon(
+    100% 100%,
+    0% 99%,
+    0 66%,
+    31% 66%,
+    26% 46%,
+    42% 32%,
+    80% 31%,
+    80% 65%,
+    100% 66%
+  );
+}
+
+.blue-box-vsp {
+  position: absolute;
+  top: 50%;
+  left: 38.9%;
+  height: 2.9%;
+  width: 3.2%;
+  /* background-color: blue;
+  opacity: 30%; */
+  clip-path: polygon(
+    68% 40%,
+    100% 40%,
+    100% 76%,
+    65% 100%,
+    1% 99%,
+    0 61%,
+    58% 60%
+  );
+}
+
+.blue-box-wsp {
+  position: absolute;
+  top: 67.8%;
+  left: 44.8%;
+  height: 1.2%;
+  width: 3.9%;
+  /* background-color: blue;
+  opacity: 30%; */
+}
+
+.institution {
+  text-align: left;
+  padding: 5px;
+}
+
+.light-green {
+  background-color: rgb(185, 234, 185);
+  color: black;
+}
+
+.light-green:hover {
+  background-color: #44b649;
+  color: white;
+  cursor: pointer;
+}
+
+.goldenrod {
+  background-color: rgb(255, 240, 155);
+  color: black;
+}
+
+.goldenrod:hover {
+  background-color: #cea42b;
+  color: white;
+  cursor: pointer;
+}
+
+.light-purple {
+  background-color: rgb(234, 198, 234);
+  color: black;
+}
+
+.light-purple:hover {
+  background-color: #7152a2;
+  color: white;
+  cursor: pointer;
+}
+
+.light-blue {
+  background-color: rgb(197, 238, 252);
+  color: black;
+}
+
+.light-blue:hover {
+  background-color: #57a3d4;
+  color: white;
+  cursor: pointer;
+}
+
+.white {
+  background-color: white;
+}
+
+.analysts {
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  gap: 20px;
+}
+
+.button-row {
+  justify-content: center;
+  display: flex;
+  gap: 15px;
+}
+
+/* button {
+  font-size: 14px;
+  padding: 6px;
+  border: 1px solid;
+} */
+
+button:hover {
+  background-color: #cecece;
+  cursor: pointer;
+}
